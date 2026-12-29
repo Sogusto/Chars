@@ -18,11 +18,6 @@
     "Itadori": {"Tier": 1000, "PlayersPermission": [11297047387], "Icon": 7061182461},
     "Itachi": {"Tier": 1000, "PlayersPermission": [], "Icon": 5561921617},
     "GojoTeen": {"Tier": 1000, "PlayersPermission": [], "Icon": 14023532241},
-    "Eren": {"Tier": 200, "PlayersPermission": [], "Icon": 5526435935},
-    "SukunaHeian": {"Tier": 2000, "PlayersPermission": [], "Icon": 112861864668055},
-    "Inumaki": {"Tier": 2000, "PlayersPermission": [11020147146], "Icon": 6421507763},
     "Giorno": {"Tier": 2500, "PlayersPermission": [], "Icon": 7148008553},
-    "Will": {"Tier": 100, "PlayersPermission": [], "Icon": 98611944137962},
-    "Estarossa": {"Tier": 100, "PlayersPermission": [], "Icon": 80148128373189}
   }
 }
